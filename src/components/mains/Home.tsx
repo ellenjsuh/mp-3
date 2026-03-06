@@ -32,7 +32,7 @@ export default function Home() {
     return (
         <StyledMain>
             <h2>Home</h2>
-            <img src="../../../public/smiski_laptop.jpg"
+            <img src="/../../../public/smiski_laptop.jpg"
                  alt="Smiski figurine sitting and holding laptop icon"
                  width="200" height="200"/>
             <StyledTab>
