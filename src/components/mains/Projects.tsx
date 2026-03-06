@@ -108,7 +108,7 @@ export default function Projects() {
     //calc functions
     const [firstInput, setFirstInput] = useState('');
     const [secondInput, setSecondInput] = useState('');
-    const [answer, setAnswer] = useState('');
+    const [answer, setAnswer] = useState(0);
 
     function addition() {
         setAnswer(Number(firstInput)+Number(secondInput));
@@ -133,7 +133,7 @@ export default function Projects() {
     function clearAll() {
         setFirstInput('');
         setSecondInput('');
-        setAnswer('');
+        setAnswer(0);
     }
     //calc functions end
 
