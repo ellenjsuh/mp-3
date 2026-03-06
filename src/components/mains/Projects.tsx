@@ -226,7 +226,7 @@ export default function Projects() {
                         <br/>
                     </h3>
 
-                    <img src="../../../public/smiski_presenting.png"
+                    <img src="/smiski_presenting.png"
                          alt="Smiski figurine holding book and pointing with stick"
                          id="smiski_presenting"
                     />
